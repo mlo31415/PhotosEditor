@@ -33,4 +33,7 @@ PhotosEditor State.json
 # because that is where its other files live; they are photographs, they can be
 # large, and they belong to whoever is running it -- not in the repository.
 Photo Backups/
+
+# The shared copy of the server's album tree (named AlbumHierarchy.json until 2026-11)
+Piwigo AlbumHierarchy.json
 AlbumHierarchy.json

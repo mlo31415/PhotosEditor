@@ -70,13 +70,13 @@ pe.requests.get = lambda url, **kw: Resp()
 pe._pick_derivative_url = lambda *a, **k: "https://piwigo.invalid/p.jpg"
 
 tmp = Path(tempfile.mkdtemp())
-(tmp / "AlbumHierarchy.json").write_text(json.dumps(
+(tmp / "Piwigo AlbumHierarchy.json").write_text(json.dumps(
     [{"id": 1, "name": "Fan Photos", "fullname": "Fan Photos",
       "total_nb_images": PHOTOS, "children": [
           {"id": ALBUM_ID, "name": "Chicon", "fullname": ALBUM_NAME,
            "total_nb_images": PHOTOS, "children": []}]}]),
     encoding="utf-8")
-pe.AlbumHierarchy._album_hierarchy_file = lambda: tmp / "AlbumHierarchy.json"
+pe.AlbumHierarchy._album_hierarchy_file = lambda: tmp / "Piwigo AlbumHierarchy.json"
 # The startup refresh would fetch a new hierarchy over the one above
 pe.PhotosEditor._refresh_hierarchy_on_startup = lambda self: None
 

@@ -2487,7 +2487,7 @@ class PhotosEditor:
     # Startup album hierarchy refresh
     # -----------------------------------------------------------------------
     def _refresh_hierarchy_on_startup(self):
-        """Fetch the album list from Piwigo and save AlbumHierarchy.json.
+        """Fetch the album list from Piwigo and save Piwigo AlbumHierarchy.json.
         Runs in a background thread; status bar shows progress."""
         self.set_status("Refreshing album hierarchy…")
 
@@ -2566,7 +2566,7 @@ class PhotosEditor:
                                        album_id_attr: str, album_name_attr: str,
                                        album_var: tk.StringVar,
                                        load_fn):
-        """Load AlbumHierarchy.json into `panel`'s AlbumTreeWidget."""
+        """Load Piwigo AlbumHierarchy.json into `panel`'s AlbumTreeWidget."""
         try:
             hier_file = AlbumHierarchy._album_hierarchy_file()
             if not hier_file.exists():
@@ -2599,7 +2599,7 @@ class PhotosEditor:
         panel.atw.populate(hierarchy, select_id=current_id)
 
     def _populate_source_hierarchy_tree(self):
-        """Load AlbumHierarchy.json into the source (left) embedded tree."""
+        """Load Piwigo AlbumHierarchy.json into the source (left) embedded tree."""
         self._populate_panel_hierarchy_tree(
             self._source_panel,
             saved_id_attr   = '_saved_album_id',
@@ -2611,7 +2611,7 @@ class PhotosEditor:
         )
 
     def _populate_hierarchy_tree(self):
-        """Load AlbumHierarchy.json into the target (right) embedded tree."""
+        """Load Piwigo AlbumHierarchy.json into the target (right) embedded tree."""
         self._populate_panel_hierarchy_tree(
             self._target_panel,
             saved_id_attr   = '_saved_target_album_id',

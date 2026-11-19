@@ -112,7 +112,7 @@ log itself, and a log whose records are all done is renamed `Completed - …`.
 | `PhotosEditor Params.json` | server URL, credentials and the settings below |
 | `Piwigo Credentials.json` | credentials, if kept separately |
 | `PhotosEditor State.json` | window geometry, last albums, download timings |
-| `AlbumHierarchy.json` | cached album tree, refreshed at startup |
+| `Piwigo AlbumHierarchy.json` | cached album tree, refreshed at startup (shared with the other Piwigo programs; `AlbumHierarchy.json` until 2026-11) |
 
 Settings in the params file: `verify_ssl`, `rate_limit_calls_per_second`
 (default 2.0), `sync_metadata`, `refresh_representative`, and
