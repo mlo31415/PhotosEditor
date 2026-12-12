@@ -77,7 +77,7 @@ rec = {"saved": "t1", "photo id": 11, "file": "p11.jpg", "album": "A",
 # the params file (the start-up migration), and the real one is not the test's
 from CredentialStore import CredentialStore as _CredentialStore
 pe._store = _CredentialStore(tmp, "PhotosEditor Params.json")
-pe.STATE_FILE = tmp / "PhotosEditor State.json"
+pe.STATE_FILE = tmp / "PhotosEditor state.json"
 (tmp / "Piwigo Credentials.json").write_text(json.dumps(
     {"url": "https://piwigo.invalid", "username": "u", "password": "p",
      "verify_ssl": False}), encoding="utf-8")

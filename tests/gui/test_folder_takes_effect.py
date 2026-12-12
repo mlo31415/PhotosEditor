@@ -85,7 +85,7 @@ log(A, 11, "Alpha", 3)
 log(B, 22, "Beta", 2)
 
 pe._store = CredentialStore(tmp, "PhotosEditor Params.json")
-pe.STATE_FILE = tmp / "PhotosEditor State.json"
+pe.STATE_FILE = tmp / "PhotosEditor state.json"
 (tmp / "Piwigo Credentials.json").write_text(json.dumps(
     {"url": "https://piwigo.invalid", "username": "u", "password": "p",
      "verify_ssl": False}), encoding="utf-8")

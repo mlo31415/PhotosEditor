@@ -36,7 +36,7 @@ recs = [{"saved": f"2026-08-2{i} 10:00:00", "photo id": 11, "file": "p11.jpg",
     "\n\n".join(json.dumps(r, indent=2) for r in recs) + "\n\n", encoding="utf-8")
 
 pe._store = CredentialStore(tmp, "PhotosEditor Params.json")
-pe.STATE_FILE = tmp / "PhotosEditor State.json"
+pe.STATE_FILE = tmp / "PhotosEditor state.json"
 (tmp / "Piwigo Credentials.json").write_text(json.dumps(
     {"url": "https://piwigo.invalid", "username": "u", "password": "p",
      "verify_ssl": False}), encoding="utf-8")

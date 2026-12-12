@@ -65,7 +65,7 @@ pe._pick_derivative_url = lambda *a, **k: "https://piwigo.invalid/p.jpg"
 
 tmp = Path(tempfile.mkdtemp())
 pe._store = CredentialStore(tmp, "PhotosEditor Params.json")
-pe.STATE_FILE = tmp / "PhotosEditor State.json"
+pe.STATE_FILE = tmp / "PhotosEditor state.json"
 (tmp / "Piwigo Credentials.json").write_text(json.dumps(
     {"url": "https://piwigo.invalid", "username": "u", "password": "p",
      "verify_ssl": False}), encoding="utf-8")

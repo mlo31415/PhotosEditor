@@ -34,7 +34,7 @@ START = {"path": ".", "sync_metadata": False, "refresh_representative": True,
          "max_upload_pixels": 4000000}
 params.write_text(json.dumps(START, indent=2), encoding="utf-8")
 pe._store = CredentialStore(tmp, "PhotosEditor Params.json")
-pe.STATE_FILE = tmp / "PhotosEditor State.json"   # keep the real one out of it
+pe.STATE_FILE = tmp / "PhotosEditor state.json"   # keep the real one out of it
 
 root = tk.Tk(); root.geometry("1200x800")
 app = pe.PhotosEditor(root)

@@ -28,7 +28,7 @@ tk.Tk.report_callback_exception = _report
 
 tmp = Path(tempfile.mkdtemp())
 pe._store = CredentialStore(tmp, "PhotosEditor Params.json")
-pe.STATE_FILE = tmp / "PhotosEditor State.json"   # keep the real one out of it     # uploading off
+pe.STATE_FILE = tmp / "PhotosEditor state.json"   # keep the real one out of it     # uploading off
 
 
 class NoServer:

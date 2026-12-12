@@ -67,7 +67,7 @@ tmp = Path(tempfile.mkdtemp())
                  rec(ALIVE, "t3", "c@x")]) + "\n\n", encoding="utf-8")
 
 pe._store = CredentialStore(tmp, "PhotosEditor Params.json")
-pe.STATE_FILE = tmp / "PhotosEditor State.json"
+pe.STATE_FILE = tmp / "PhotosEditor state.json"
 (tmp / "Piwigo Credentials.json").write_text(json.dumps(
     {"url": "https://piwigo.invalid", "username": "u", "password": "p",
      "verify_ssl": False}), encoding="utf-8")

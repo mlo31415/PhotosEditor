@@ -87,7 +87,7 @@ done_log = A / (pe.SS_COMPLETED_PREFIX + "SlideShow Output 2026-08-30 10.00.00.j
 done_log.write_text(logs[0].read_text(encoding="utf-8"), encoding="utf-8")
 
 pe._store = CredentialStore(tmp, "PhotosEditor Params.json")
-pe.STATE_FILE = tmp / "PhotosEditor State.json"
+pe.STATE_FILE = tmp / "PhotosEditor state.json"
 (tmp / "Piwigo Credentials.json").write_text(json.dumps(
     {"url": "https://piwigo.invalid", "username": "u", "password": "p",
      "verify_ssl": False}), encoding="utf-8")

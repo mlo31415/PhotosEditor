@@ -35,7 +35,7 @@ tk.Tk.report_callback_exception = _report
 tmp = Path(tempfile.mkdtemp())
 params = tmp / "PhotosEditor Params.json"
 pe._store = CredentialStore(tmp, "PhotosEditor Params.json")
-pe.STATE_FILE = tmp / "PhotosEditor State.json"   # keep the real one out of it
+pe.STATE_FILE = tmp / "PhotosEditor state.json"   # keep the real one out of it
 # Credentials the workers can load; they point at nothing, and the client class
 # below never lets a request out anyway
 (tmp / "Piwigo Credentials.json").write_text(json.dumps(
