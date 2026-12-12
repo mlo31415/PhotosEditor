@@ -27,7 +27,7 @@ PhotosEditor.docx
 *.log
 
 # Runtime / per-user state
-PhotosEditor State.json
+PhotosEditor state.json
 
 # Copies of photos kept before they were edited.  They live beside the program
 # because that is where its other files live; they are photographs, they can be

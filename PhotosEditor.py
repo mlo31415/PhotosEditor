@@ -116,7 +116,7 @@ CUSTOM_FIELDS = [
 # sizes are only the fallback for a photo with no element_url, largest first.
 VIEWER_FALLBACK_SIZES = ("xxlarge", "xlarge", "large", "medium", "small",
                          "2small", "thumb")
-STATE_FILE         = _SCRIPT_DIR / "PhotosEditor State.json"
+STATE_FILE         = _SCRIPT_DIR / "PhotosEditor state.json"
 
 # Uploading is off unless the params file says otherwise, so a fresh setup, a
 # lost params file or an unreadable one all leave Piwigo untouched.  Every
